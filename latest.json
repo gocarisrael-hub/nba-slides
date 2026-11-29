@@ -1,18 +1,14 @@
 {
- "slate_date": "2026-11-25",
+ "slate_date": "2026-11-28",
  "package_version": "v1",
- "date_label": "Wednesday 25 November 2026, US games",
- "base": "https://gocarisrael-hub.github.io/nba-slides/2026-11-25/v1",
+ "date_label": "Saturday 28 November 2026, US games",
+ "base": "https://gocarisrael-hub.github.io/nba-slides/2026-11-28/v1",
  "slides": [
-  "01_SAS_POR.jpg",
-  "02_CHI_CHA.jpg",
-  "03_MIN_OKC.jpg",
-  "04_PHX_HOU.jpg",
-  "05_MIA_PHI.jpg",
-  "06_CLE_NYK.jpg",
-  "07_SAC_GSW.jpg",
-  "08_BKN_MIL.jpg",
-  "09_LAC_MEM.jpg"
+  "01_OKC_MIL.jpg",
+  "02_BKN_CHA.jpg",
+  "03_IND_CHI.jpg",
+  "04_ORL_WAS.jpg",
+  "05_PHI_HOU.jpg"
  ],
  "caption": "caption.txt"
 }
