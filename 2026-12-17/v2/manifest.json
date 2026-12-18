@@ -1,0 +1,77 @@
+{
+ "slate_date": "2026-12-17",
+ "date_label": "Thursday 17 December 2026, US games",
+ "n_games": 3,
+ "layout": "detailed",
+ "scorer_version": "v0.3.0",
+ "registry_version": "2026-27-r4",
+ "package_version": "v2",
+ "items": [
+  {
+   "position": 1,
+   "away": {
+    "tricode": "DAL",
+    "nickname": "Mavericks",
+    "asset_id": "dal_cooper_flagg",
+    "sprite": "assets/sprites_user/dal_cooper_flagg.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "PHI",
+    "nickname": "76ers",
+    "asset_id": "phi_tyrese_maxey",
+    "sprite": "assets/sprites_user/phi_tyrese_maxey.png",
+    "label": null
+   },
+   "overall_stars": 5,
+   "filename": "01_DAL_PHI.png",
+   "competitiveness_stars": 5,
+   "quality_stars": 4,
+   "individual_stars": 4
+  },
+  {
+   "position": 2,
+   "away": {
+    "tricode": "ATL",
+    "nickname": "Hawks",
+    "asset_id": "atl_jalen_johnson",
+    "sprite": "assets/sprites_user/atl_jalen_johnson.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "DEN",
+    "nickname": "Nuggets",
+    "asset_id": "den_jokic",
+    "sprite": "assets/sprites_user/den_jokic.png",
+    "label": null
+   },
+   "overall_stars": 3,
+   "filename": "02_ATL_DEN.png",
+   "competitiveness_stars": 3,
+   "quality_stars": 3,
+   "individual_stars": 3
+  },
+  {
+   "position": 3,
+   "away": {
+    "tricode": "POR",
+    "nickname": "Trail Blazers",
+    "asset_id": "por_avdija",
+    "sprite": "assets/sprites_user/por_avdija.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "IND",
+    "nickname": "Pacers",
+    "asset_id": "ind_pascal_siakam",
+    "sprite": "assets/sprites_user/ind_pascal_siakam.png",
+    "label": null
+   },
+   "overall_stars": 2,
+   "filename": "03_POR_IND.png",
+   "competitiveness_stars": 3,
+   "quality_stars": 3,
+   "individual_stars": 2
+  }
+ ]
+}

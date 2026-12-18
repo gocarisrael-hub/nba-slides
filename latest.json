@@ -1,11 +1,12 @@
 {
- "slate_date": "2026-12-05",
- "package_version": "v1",
- "date_label": "Saturday 5 December 2026, US games",
- "base": "https://gocarisrael-hub.github.io/nba-slides/2026-12-05/v1",
+ "slate_date": "2026-12-17",
+ "package_version": "v2",
+ "date_label": "Thursday 17 December 2026, US games",
+ "base": "https://gocarisrael-hub.github.io/nba-slides/2026-12-17/v2",
  "slides": [
-  "01_BOS_DET.jpg",
-  "02_MEM_POR.jpg"
+  "01_DAL_PHI.jpg",
+  "02_ATL_DEN.jpg",
+  "03_POR_IND.jpg"
  ],
  "caption": "caption.txt"
 }
