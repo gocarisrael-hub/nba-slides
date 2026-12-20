@@ -1,0 +1,99 @@
+{
+ "slate_date": "2026-12-19",
+ "date_label": "Saturday 19 December 2026, US games",
+ "n_games": 4,
+ "layout": "detailed",
+ "scorer_version": "v0.3.0",
+ "registry_version": "2026-27-r4",
+ "package_version": "v2",
+ "items": [
+  {
+   "position": 1,
+   "away": {
+    "tricode": "LAL",
+    "nickname": "Lakers",
+    "asset_id": "lal_luka_doncic",
+    "sprite": "assets/sprites_user/lal_luka_doncic.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "DEN",
+    "nickname": "Nuggets",
+    "asset_id": "den_jokic",
+    "sprite": "assets/sprites_user/den_jokic.png",
+    "label": null
+   },
+   "overall_stars": 5,
+   "filename": "01_LAL_DEN.png",
+   "competitiveness_stars": 5,
+   "quality_stars": 3,
+   "individual_stars": 3
+  },
+  {
+   "position": 2,
+   "away": {
+    "tricode": "POR",
+    "nickname": "Trail Blazers",
+    "asset_id": "por_avdija",
+    "sprite": "assets/sprites_user/por_avdija.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "CHA",
+    "nickname": "Hornets",
+    "asset_id": "cha_brandon_miller",
+    "sprite": "assets/sprites_user/cha_brandon_miller.png",
+    "label": null
+   },
+   "overall_stars": 4,
+   "filename": "02_POR_CHA.png",
+   "competitiveness_stars": 5,
+   "quality_stars": 3,
+   "individual_stars": 3
+  },
+  {
+   "position": 3,
+   "away": {
+    "tricode": "CHI",
+    "nickname": "Bulls",
+    "asset_id": "chi_josh_giddey",
+    "sprite": "assets/sprites_user/chi_josh_giddey.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "DAL",
+    "nickname": "Mavericks",
+    "asset_id": "dal_cooper_flagg",
+    "sprite": "assets/sprites_user/dal_cooper_flagg.png",
+    "label": null
+   },
+   "overall_stars": 3,
+   "filename": "03_CHI_DAL.png",
+   "competitiveness_stars": 1,
+   "quality_stars": 3,
+   "individual_stars": 5
+  },
+  {
+   "position": 4,
+   "away": {
+    "tricode": "ORL",
+    "nickname": "Magic",
+    "asset_id": "orl_paolo_banchero",
+    "sprite": "assets/sprites_user/orl_paolo_banchero.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "ATL",
+    "nickname": "Hawks",
+    "asset_id": "atl_jalen_johnson",
+    "sprite": "assets/sprites_user/atl_jalen_johnson.png",
+    "label": null
+   },
+   "overall_stars": 3,
+   "filename": "04_ORL_ATL.png",
+   "competitiveness_stars": 4,
+   "quality_stars": 4,
+   "individual_stars": 1
+  }
+ ]
+}
