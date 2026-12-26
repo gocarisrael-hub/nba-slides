@@ -1,0 +1,121 @@
+{
+ "slate_date": "2026-12-25",
+ "date_label": "Friday 25 December 2026, US games",
+ "n_games": 5,
+ "layout": "detailed",
+ "scorer_version": "v0.3.0",
+ "registry_version": "2026-27-r4",
+ "package_version": "v1",
+ "items": [
+  {
+   "position": 1,
+   "away": {
+    "tricode": "OKC",
+    "nickname": "Thunder",
+    "asset_id": "okc_shai_gilgeous_alexander",
+    "sprite": "assets/sprites_user/okc_shai_gilgeous_alexander.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "MIN",
+    "nickname": "Timberwolves",
+    "asset_id": "min_anthony_edwards",
+    "sprite": "assets/sprites_user/min_anthony_edwards.png",
+    "label": null
+   },
+   "overall_stars": 4,
+   "filename": "01_OKC_MIN.png",
+   "competitiveness_stars": 4,
+   "quality_stars": 3,
+   "individual_stars": 4
+  },
+  {
+   "position": 2,
+   "away": {
+    "tricode": "DEN",
+    "nickname": "Nuggets",
+    "asset_id": "den_jokic",
+    "sprite": "assets/sprites_user/den_jokic.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "GSW",
+    "nickname": "Warriors",
+    "asset_id": "gsw_curry",
+    "sprite": "assets/sprites_user/gsw_curry.png",
+    "label": null
+   },
+   "overall_stars": 3,
+   "filename": "02_DEN_GSW.png",
+   "competitiveness_stars": 3,
+   "quality_stars": 3,
+   "individual_stars": 4
+  },
+  {
+   "position": 3,
+   "away": {
+    "tricode": "SAS",
+    "nickname": "Spurs",
+    "asset_id": "sas_wembanyama",
+    "sprite": "assets/sprites_user/sas_wembanyama.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "NYK",
+    "nickname": "Knicks",
+    "asset_id": "nyk_jalen_brunson",
+    "sprite": "assets/sprites_user/nyk_jalen_brunson.png",
+    "label": null
+   },
+   "overall_stars": 3,
+   "filename": "03_SAS_NYK.png",
+   "competitiveness_stars": 4,
+   "quality_stars": 1,
+   "individual_stars": 3
+  },
+  {
+   "position": 4,
+   "away": {
+    "tricode": "PHI",
+    "nickname": "76ers",
+    "asset_id": "phi_tyrese_maxey",
+    "sprite": "assets/sprites_user/phi_tyrese_maxey.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "LAL",
+    "nickname": "Lakers",
+    "asset_id": "lal_luka_doncic",
+    "sprite": "assets/sprites_user/lal_luka_doncic.png",
+    "label": null
+   },
+   "overall_stars": 3,
+   "filename": "04_PHI_LAL.png",
+   "competitiveness_stars": 3,
+   "quality_stars": 3,
+   "individual_stars": 3
+  },
+  {
+   "position": 5,
+   "away": {
+    "tricode": "MIA",
+    "nickname": "Heat",
+    "asset_id": "mia_giannis_antetokounmpo",
+    "sprite": "assets/sprites_user/mia_giannis_antetokounmpo.png",
+    "label": null
+   },
+   "home": {
+    "tricode": "BOS",
+    "nickname": "Celtics",
+    "asset_id": "bos_tatum",
+    "sprite": "assets/sprites_user/bos_tatum.png",
+    "label": null
+   },
+   "overall_stars": 1,
+   "filename": "05_MIA_BOS.png",
+   "competitiveness_stars": 1,
+   "quality_stars": 1,
+   "individual_stars": 1
+  }
+ ]
+}
